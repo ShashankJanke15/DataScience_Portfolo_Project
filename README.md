@@ -463,6 +463,82 @@ DataScience_Portfolo_Project/
 └── LICENSE                         # Project license
 ```
 
+## 📚 References & Resources
+
+### Academic & Research Papers
+
+1. **Lewis, P., et al. (2020).** "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks." *Proceedings of NeurIPS 2020.* https://arxiv.org/abs/2005.11401
+   - Foundational paper on RAG architecture and implementation
+
+2. **Reimers, N., & Gurevych, I. (2019).** "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks." *Proceedings of EMNLP 2019.* https://arxiv.org/abs/1908.10084
+   - Basis for sentence-transformers embedding model used in this project
+
+3. **Brown, T., et al. (2020).** "Language Models are Few-Shot Learners." *Advances in Neural Information Processing Systems.* https://arxiv.org/abs/2005.14165
+   - GPT-3 architecture and capabilities underlying GPT-4o-mini
+
+### Technical Documentation
+
+4. **OpenAI. (2024).** "GPT-4 and GPT-4 Turbo Documentation." OpenAI Platform Docs. https://platform.openai.com/docs/models/gpt-4-and-gpt-4-turbo
+   - Official documentation for GPT-4o-mini model configuration and API usage
+
+5. **Streamlit Inc. (2024).** "Streamlit Documentation - Build Conversational Apps." https://docs.streamlit.io/
+   - Framework documentation for UI development and deployment
+
+6. **ChromaDB. (2024).** "ChromaDB Documentation - The AI-native open-source embedding database." https://docs.trychroma.com/
+   - Vector database implementation guide and API reference
+
+7. **Hugging Face. (2024).** "Sentence Transformers Documentation." https://www.sbert.net/
+   - Embedding model documentation and usage examples
+
+### Implementation Guides & Tutorials
+
+8. **LangChain. (2024).** "Retrieval-Augmented Generation (RAG) Tutorial." LangChain Documentation. https://python.langchain.com/docs/use_cases/question_answering/
+   - Best practices for RAG implementation patterns
+
+9. **Pinecone. (2023).** "Retrieval Augmented Generation: Streamlining the creation of intelligent natural language processing models." Pinecone Learning Center. https://www.pinecone.io/learn/retrieval-augmented-generation/
+   - RAG architecture patterns and optimization techniques
+
+10. **Anthropic. (2024).** "Prompt Engineering Guide." Anthropic Documentation. https://docs.anthropic.com/claude/docs/prompt-engineering
+    - Advanced prompt engineering techniques and best practices
+
+### AI Ethics & Best Practices
+
+11. **OpenAI. (2023).** "GPT-4 System Card." OpenAI Technical Report. https://cdn.openai.com/papers/gpt-4-system-card.pdf
+    - Model capabilities, limitations, and safety considerations
+
+12. **Bender, E. M., et al. (2021).** "On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?" *Proceedings of FAccT 2021.* https://dl.acm.org/doi/10.1145/3442188.3445922
+    - Critical perspective on large language models and their limitations
+
+### Development Tools & Libraries
+
+13. **GitHub. (2024).** "GitHub Actions for CI/CD." GitHub Docs. https://docs.github.com/en/actions
+    - Version control and continuous deployment practices
+
+14. **Python Software Foundation. (2024).** "Python 3.11 Documentation." https://docs.python.org/3.11/
+    - Core programming language reference and standard library
+
+15. **Streamlit Inc. (2024).** "Streamlit Cloud Deployment Guide." https://docs.streamlit.io/streamlit-community-cloud/deploy-your-app
+    - Cloud deployment procedures and configuration management
+
+---
+
+## Additional Learning Resources
+
+### Recommended Reading
+- **"Building LLM Powered Applications" by Valentina Alto (2024)** - Practical guide to production GenAI systems
+- **"Prompt Engineering for Generative AI" by James Phoenix & Mike Taylor (2024)** - Comprehensive prompt design strategies
+- **"Designing Data-Intensive Applications" by Martin Kleppmann (2017)** - Database systems and architecture patterns
+
+### Online Courses Referenced
+- **DeepLearning.AI: "LangChain for LLM Application Development"** - Hands-on RAG implementation
+- **Coursera: "Generative AI with Large Language Models"** - LLM fundamentals and applications
+- **Hugging Face Course: "Natural Language Processing"** - Transformer models and embeddings
+
+### Community Resources
+- **r/MachineLearning** - Community discussions on AI implementations
+- **Streamlit Community Forum** - Deployment and UI development support
+- **OpenAI Developer Forum** - API usage patterns and troubleshooting
+
 ---
 
 ## 👨‍💻 Author
