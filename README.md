@@ -266,7 +266,7 @@ OpenAI GPT-4o-mini generates response combining:
 
 ### Step 1: Clone Repository
 ```bash
-git clone <your-repo-url>
+git clone <https://github.com/ShashankJanke15/DataScience_Portfolo_Project.git>
 cd DataScience_Portfolo_Project
 ```
 
